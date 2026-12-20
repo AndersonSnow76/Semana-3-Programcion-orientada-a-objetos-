@@ -1,6 +1,6 @@
 # Sistema de Gestión de Mascotas: Programación Tradicional vs POO
 
-**Estudiante:** [ESCRIBE AQUÍ TU NOMBRE COMPLETO]
+**Estudiante:** [ANDERSON STIVEN VARGAS LUNA]
 **Asignatura:** Programación Orientada a Objetos – Semana 3
 
 ## Descripción de los programas
